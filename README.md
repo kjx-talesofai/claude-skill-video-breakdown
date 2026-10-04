@@ -6,6 +6,8 @@ analysis folder — scene-detected keyframes, contact sheets, per-sequence sub-c
 
 Downloading is out of scope — start from a local video file.
 
+**Install:** `npx skills add kjx-talesofai/claude-skill-video-breakdown -g -a cline`
+
 ## Requirements
 
 - `ffmpeg` / `ffprobe` on PATH — `brew install ffmpeg`
@@ -66,7 +68,7 @@ Full folder spec, `TIMELINE.md` / `README.md` templates, and all tuning/grouping
 
 ## Credits
 
-[Jiaxin Kou 寇佳新](https://github.com/kjx-talesofai) · [Neta Art 捏Ta](https://www.neta.art)
+[Jiaxin Kou 寇佳新](https://github.com/kjx-talesofai)
 
 ---
 
